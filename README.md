@@ -43,7 +43,7 @@ ES|QL is Elasticsearch's new query language that uses a piped syntax (similar to
 
 ## Usage
 
-All commands can be run directly in Kibana Dev Tools or through the Elasticsearch API. Simply copy the examples and modify parameters as needed.
+All commands can be run directly in Kibana :
 
 ### Example Query
 ```esql
